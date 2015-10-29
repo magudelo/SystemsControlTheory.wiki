@@ -5,4 +5,3 @@ Welcome to the SystemsControlTheory wiki!
 Available tutorials:
 
 * [[Git]]: guide to get started using git and github
-* [[latex]]: guide to get started using latex, typesetting equations and making slides
