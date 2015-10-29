@@ -54,7 +54,7 @@ More information about `git` can be found on [http://git-scm.com/doc](https://gi
 
 # Graphical user interface
 
-`git` has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory.
+`git` has a graphical user interface, which has equivalents for all of the above commands. This should be self-explanatory. You can download a Desktop client (Windows and Mac) from the following link: [https://desktop.github.com/](https://desktop.github.com/).
 
 # Simplifying access using SSH
 
