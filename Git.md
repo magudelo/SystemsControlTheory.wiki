@@ -8,7 +8,7 @@ More specifically, `git` is a [distributed version control system](https://en.wi
 
 You can copy the 'kul-systeemtheorie' repository to your own machine with the following shell command:
 
-`git clone https://github.com/claesenm/kul-systeemtheorie.git`
+`git clone https://github.com/magudelo/SystemsControlTheory.git`
 
 (NOTE: If you have information on how to do this using the `git` GUI, please add it.)
 
