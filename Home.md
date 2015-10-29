@@ -4,4 +4,4 @@ Welcome to the SystemsControlTheory wiki!
 
 Available tutorials:
 
-* git: guide to get started using git and github
+* [[Git]]: guide to get started using git and github
