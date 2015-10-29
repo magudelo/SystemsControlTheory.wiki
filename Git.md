@@ -1,3 +1,5 @@
+Note: This wiki was written by Marc Claessen.
+
 # What is GIT?
 
 `Git` is a [version control system](https://en.wikipedia.org/wiki/Revision_control). Using `git` allows to keep track of the changes in your project. This can be useful for several reasons, for example to compare with earlier versions.
