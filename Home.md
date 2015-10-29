@@ -1,6 +1,6 @@
 Welcome to the SystemsControlTheory wiki!
 
-General guidelines: all slides are to be placed in this repository. 
+**General guidelines: **all slides are to be placed in this repository. 
 
 Available tutorials:
 
