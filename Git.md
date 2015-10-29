@@ -1,4 +1,4 @@
-**Note:** This wiki was originally written by Marc Claessen.
+**Note:** This wiki was originally written by Arnaud Installe and Marc Claessen.
 
 # What is GIT?
 
