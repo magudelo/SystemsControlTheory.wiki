@@ -1,4 +1,4 @@
-Note: This wiki was written by Marc Claessen.
+Note: This wiki was originally written by Marc Claessen and later on adapted a little bit by Mauricio Agudelo.
 
 # What is GIT?
 
@@ -8,7 +8,7 @@ More specifically, `git` is a [distributed version control system](https://en.wi
 
 # Obtaining a copy of the project
 
-You can copy the 'kul-systeemtheorie' repository to your own machine with the following shell command:
+You can copy the 'SystemsControlTheory' repository to your own machine with the following shell command:
 
 `git clone https://github.com/magudelo/SystemsControlTheory.git`
 
